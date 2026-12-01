@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 
-<body>
+<body class="pagina-inicio-body">
   <header class="navbar">
     <div class="contenedor nav-contenido">
       <a href="index.html" class="logo">Mi<strong>Tienda</strong></a>
@@ -26,35 +26,84 @@
 
   <main class="contenedor pagina-inicio">
     <section class="inicio-hero" aria-labelledby="tituloInicio">
-      <p class="inicio-etiqueta">Panel principal</p>
-      <h1 id="tituloInicio">Bienvenido al sistema administrativo de Mi Tienda</h1>
-      <p class="inicio-descripcion">Administra tu catálogo, controla las existencias y mantén la comunicación con tus clientes desde un solo lugar.</p>
-      <div class="inicio-acciones">
-        <a class="btn inicio-boton-principal" href="productos.html">Administrar productos</a>
-        <a class="btn inicio-boton-secundario" href="contacto.html">Ir a contacto</a>
+      <div class="inicio-copy">
+        <p class="inicio-etiqueta"><span class="estado-punto"></span> Tecnología de nueva generación</p>
+        <h1 id="tituloInicio">El futuro de la tecnología, <span>a tu alcance.</span></h1>
+        <p class="inicio-descripcion">Descubre componentes, periféricos y productos tecnológicos seleccionados para llevar tu setup al siguiente nivel.</p>
+        <div class="inicio-acciones">
+          <a class="btn inicio-boton-principal" href="productos.html">Explorar productos <span aria-hidden="true">&rarr;</span></a>
+          <a class="inicio-boton-secundario" href="contacto.html">Habla con nosotros</a>
+        </div>
+        <div class="inicio-confianza">
+          <span><strong>01</strong> Tecnología seleccionada</span>
+          <span><strong>02</strong> Atención personalizada</span>
+        </div>
+      </div>
+
+      <div class="inicio-visual" aria-hidden="true">
+        <div class="visual-reticula"></div>
+        <div class="visual-orbita orbita-externa"></div>
+        <div class="visual-orbita orbita-interna"></div>
+        <div class="visual-robot">
+          <svg viewBox="0 0 220 220" role="presentation">
+            <path class="robot-antena" d="M110 33V17m-8 0h16" />
+            <circle class="robot-luz-antena" cx="110" cy="12" r="5" />
+            <path class="robot-cabeza" d="M53 68 68 49h84l15 19v76l-18 20H71l-18-20V68Z" />
+            <path class="robot-visor" d="M69 84h82v39H69z" />
+            <circle class="robot-ojo" cx="91" cy="103" r="7" />
+            <circle class="robot-ojo" cx="129" cy="103" r="7" />
+            <path class="robot-boca" d="M94 137h32" />
+            <path class="robot-lateral" d="M53 91H39v30h14m114-30h14v30h-14" />
+            <path class="robot-cuello" d="M89 164v15m42-15v15m-42 0h42" />
+            <path class="robot-circuito" d="M25 67h20m-20 0v15m170-15h-20m20 0v15M25 151h20m-20 0v-15m170 15h-20m20 0v-15" />
+            <circle class="robot-nodo" cx="25" cy="67" r="3" />
+            <circle class="robot-nodo" cx="195" cy="67" r="3" />
+            <circle class="robot-nodo" cx="25" cy="151" r="3" />
+            <circle class="robot-nodo" cx="195" cy="151" r="3" />
+          </svg>
+        </div>
+        <div class="visual-tag tag-superior"><span></span> SISTEMA ACTIVO</div>
+        <div class="visual-tag tag-inferior">TECH<span>_STORE</span> // 2026</div>
       </div>
     </section>
 
-    <section class="inicio-tarjetas" aria-label="Secciones de la aplicación">
+    <div class="inicio-seccion-titulo">
+      <div>
+        <p>EXPLORA LA TIENDA</p>
+        <h2>Todo para tu mundo digital</h2>
+      </div>
+      <span>TECNOLOGÍA / INNOVACIÓN / RENDIMIENTO</span>
+    </div>
+
+    <section class="inicio-tarjetas" aria-label="Secciones de la tienda">
       <article class="inicio-tarjeta">
-        <span class="inicio-numero">01</span>
-        <h2>Catálogo e inventario</h2>
-        <p>Registra nuevos artículos, actualiza precios y supervisa las unidades disponibles en bodega.</p>
-        <a href="productos.html#registro">Abrir gestión de productos <span aria-hidden="true">&rarr;</span></a>
+        <div class="tarjeta-icono" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M7 17h34v23H7zM4 17l4-9h32l4 9M18 25h12v15H18zM12 13h.01M19 13h.01M26 13h.01M33 13h.01" /></svg>
+        </div>
+        <span class="inicio-numero">01 / CATÁLOGO</span>
+        <h3>Componentes y periféricos</h3>
+        <p>Encuentra productos para armar, mejorar y personalizar tu setup tecnológico.</p>
+        <a href="productos.html#productos">Ver catálogo <span aria-hidden="true">&rarr;</span></a>
       </article>
 
       <article class="inicio-tarjeta">
-        <span class="inicio-numero">02</span>
-        <h2>Operaciones CRUD</h2>
-        <p>Crea, consulta, edita y elimina los productos de tu tienda desde un solo panel.</p>
-        <a href="productos.html#productos">Ver productos registrados <span aria-hidden="true">&rarr;</span></a>
+        <div class="tarjeta-icono" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M8 11h32v29H8zM15 5v12m18-12v12M8 21h32M16 28h6m4 0h6m-16 7h6m4 0h6" /></svg>
+        </div>
+        <span class="inicio-numero">02 / INVENTARIO</span>
+        <h3>Stock bajo control</h3>
+        <p>Consulta disponibilidad, precios y detalles de los productos en un solo lugar.</p>
+        <a href="productos.html">Explorar inventario <span aria-hidden="true">&rarr;</span></a>
       </article>
 
       <article class="inicio-tarjeta">
-        <span class="inicio-numero">03</span>
-        <h2>Atención y soporte</h2>
-        <p>Accede al formulario de contacto para enviar consultas, reportes o solicitudes administrativas.</p>
-        <a href="contacto.html">Ir al formulario <span aria-hidden="true">&rarr;</span></a>
+        <div class="tarjeta-icono" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M8 25v-4a16 16 0 0 1 32 0v4M8 25h7v12h-4a3 3 0 0 1-3-3zm32 0h-7v12h4a3 3 0 0 0 3-3zM33 38a13 13 0 0 1-10 5h-3" /></svg>
+        </div>
+        <span class="inicio-numero">03 / SOPORTE</span>
+        <h3>Asesoría especializada</h3>
+        <p>¿Buscas algo en particular? Nuestro equipo está listo para ayudarte.</p>
+        <a href="contacto.html">Contactar al equipo <span aria-hidden="true">&rarr;</span></a>
       </article>
     </section>
   </main>
