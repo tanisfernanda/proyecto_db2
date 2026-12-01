@@ -1,5 +1,3 @@
-
-
 * {
     margin: 0;
     padding: 0;
@@ -93,139 +91,274 @@ main {
 }
 
 /* --- Inicio --- */
+.pagina-inicio-body {
+    background-color: #09111d;
+    color: #e6eef7;
+    background-image:
+        radial-gradient(ellipse at 75% 16%, rgba(19, 210, 181, 0.1), transparent 34%),
+        linear-gradient(rgba(107, 141, 168, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(107, 141, 168, 0.035) 1px, transparent 1px);
+    background-size: auto, 40px 40px, 40px 40px;
+}
+
+.pagina-inicio-body .navbar {
+    border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+    background: rgba(9, 17, 29, 0.94);
+    box-shadow: none;
+    backdrop-filter: blur(14px);
+}
+
+.pagina-inicio-body .logo {
+    color: #e6eef7;
+}
+
+.pagina-inicio-body .logo strong,
+.pagina-inicio-body .nav-links a[aria-current="page"] {
+    color: #27e0bf;
+}
+
+.pagina-inicio-body .nav-links a {
+    color: #9aaabd;
+}
+
+.pagina-inicio-body .nav-links a:hover {
+    color: #27e0bf;
+}
+
 .pagina-inicio {
     padding-top: 0;
 }
 
 .inicio-hero {
+    min-height: 330px;
+    position: relative;
+    overflow: hidden;
     margin-bottom: 28px;
-    padding: 44px 42px;
-    border-radius: 16px;
-    background: linear-gradient(120deg, #123b38, #147d69);
-    box-shadow: 0 12px 26px rgba(18, 59, 56, 0.16);
-    color: #ffffff;
+    padding: 42px 50px;
+    border: 1px solid rgba(39, 224, 191, 0.2);
+    border-radius: 18px;
+    background:
+        linear-gradient(105deg, rgba(13, 27, 44, 0.98) 0%, rgba(13, 27, 44, 0.92) 48%, rgba(10, 48, 57, 0.82) 100%);
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28), inset 0 0 60px rgba(39, 224, 191, 0.035);
+}
+
+.inicio-hero::before,
+.inicio-hero::after {
+    position: absolute;
+    z-index: 0;
+    width: 170px;
+    height: 170px;
+    border-color: rgba(39, 224, 191, 0.28);
+    border-style: solid;
+    content: "";
+    pointer-events: none;
+}
+
+.inicio-hero::before {
+    top: 0;
+    left: 0;
+    border-width: 1px 0 0 1px;
+    border-top-left-radius: 18px;
+}
+
+.inicio-hero::after {
+    right: 0;
+    bottom: 0;
+    border-width: 0 1px 1px 0;
+    border-bottom-right-radius: 18px;
+}
+
+.inicio-copy {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
 }
 
 .inicio-etiqueta {
-    display: inline-block;
-    margin-bottom: 14px;
-    padding: 4px 12px;
-    border: 1px solid rgba(209, 250, 229, 0.35);
-    border-radius: 20px;
-    background: rgba(209, 250, 229, 0.12);
-    color: #d1fae5;
-    font-size: 0.78rem;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 18px;
+    color: #5debd1;
+    font-size: 0.74rem;
     font-weight: 600;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
 }
 
+.estado-punto {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #27e0bf;
+    box-shadow: 0 0 12px #27e0bf;
+}
+
 .inicio-hero h1 {
-    max-width: 700px;
-    color: #ffffff;
-    font-size: clamp(1.9rem, 4vw, 2.5rem);
-    line-height: 1.25;
+    max-width: 610px;
+    color: #f2f7fc;
+    font-size: clamp(2.15rem, 4vw, 3.25rem);
+    line-height: 1.12;
+    letter-spacing: -0.045em;
+}
+
+.inicio-hero h1 span {
+    color: #27e0bf;
 }
 
 .inicio-descripcion {
-    max-width: 610px;
-    margin-top: 14px;
-    color: #e2f5ef;
-    font-size: 0.96rem;
+    max-width: 520px;
+    margin-top: 18px;
+    color: #a6b6c8;
+    font-size: 0.93rem;
 }
 
 .inicio-acciones {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 22px;
+    gap: 18px;
+    margin-top: 26px;
 }
 
 .inicio-acciones .btn {
     display: inline-block;
+    padding: 12px 18px;
+    border-radius: 7px;
+    font-size: 0.87rem;
     text-decoration: none;
 }
 
 .inicio-boton-principal {
-    background-color: #26a987;
-    color: #ffffff;
+    background: #20c9aa;
+    box-shadow: 0 0 22px rgba(32, 201, 170, 0.2);
+    color: #071712;
 }
 
 .inicio-boton-principal:hover {
-    background-color: #218c72;
+    background: #52e5c7;
 }
 
 .inicio-boton-secundario {
-    border: 1px solid rgba(255, 255, 255, 0.35);
-    background-color: rgba(255, 255, 255, 0.1);
-    color: #ffffff;
+    color: #d5e0eb;
+    font-size: 0.87rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s;
 }
 
 .inicio-boton-secundario:hover {
-    background-color: rgba(255, 255, 255, 0.2);
+    color: #27e0bf;
+}
+
+.inicio-confianza {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 26px;
+    margin-top: 34px;
+    color: #7f91a5;
+    font-size: 0.72rem;
+    letter-spacing: 0.025em;
+}
+
+.inicio-confianza strong {
+    margin-right: 5px;
+    color: #27e0bf;
+    font-size: 0.68rem;
 }
 
 .inicio-tarjetas {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-    padding-bottom: 8px;
+    gap: 16px;
+    padding-bottom: 12px;
+}
+
+.inicio-seccion-titulo {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0 0 17px;
+}
+
+.inicio-seccion-titulo p {
+    margin-bottom: 3px;
+    color: #27cdb1;
+    font-family: Consolas, monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.13em;
+}
+
+.inicio-seccion-titulo h2 {
+    color: #e5edf5;
+    font-size: 1.2rem;
+}
+
+.inicio-seccion-titulo > span {
+    padding-bottom: 4px;
+    color: #62768a;
+    font-family: Consolas, monospace;
+    font-size: 0.58rem;
+    letter-spacing: 0.08em;
 }
 
 .inicio-tarjeta {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    min-height: 205px;
-    padding: 20px;
-    border: 1px solid #e5eeeb;
-    border-radius: 13px;
-    background-color: #ffffff;
-    box-shadow: 0 5px 16px rgba(15, 23, 42, 0.05);
-    transition: transform 0.2s, box-shadow 0.2s;
+    min-height: 220px;
+    padding: 21px;
+    border: 1px solid #1c3041;
+    border-radius: 10px;
+    background: linear-gradient(145deg, rgba(17, 32, 48, 0.95), rgba(12, 24, 38, 0.95));
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
 }
 
 .inicio-tarjeta:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.09);
+    border-color: rgba(39, 224, 191, 0.42);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24), 0 0 20px rgba(39, 224, 191, 0.05);
 }
 
 .inicio-numero {
-    display: grid;
-    width: 36px;
-    height: 36px;
-    margin-bottom: 10px;
-    place-items: center;
-    border-radius: 9px;
-    background-color: #e6f5f0;
-    color: #16836f;
-    font-weight: 700;
+    margin-bottom: 5px;
+    color: #38cdb3;
+    font-family: Consolas, monospace;
+    font-size: 0.63rem;
+    letter-spacing: 0.1em;
 }
 
-.inicio-tarjeta h2 {
+.inicio-tarjeta h3 {
     margin-bottom: 5px;
-    color: #172b28;
-    font-size: 1.04rem;
+    color: #e6edf5;
+    font-size: 0.98rem;
 }
 
 .inicio-tarjeta p {
     margin-bottom: 14px;
-    color: #647672;
-    font-size: 0.86rem;
+    color: #8fa0b0;
+    font-size: 0.81rem;
 }
 
 .inicio-tarjeta a {
     margin-top: auto;
-    color: #16836f;
-    font-size: 0.87rem;
+    color: #4cdec3;
+    font-size: 0.79rem;
     font-weight: 600;
     text-decoration: none;
 }
 
 .inicio-tarjeta a:hover {
-    color: #105e50;
+    color: #a2ffeb;
     text-decoration: underline;
+}
+
+.pagina-inicio-body .footer {
+    border-top: 1px solid rgba(148, 163, 184, 0.1);
+    background: #070d16;
+    color: #718296;
 }
 
 /* --- Layout del Panel (Formulario + Lista) --- */
@@ -358,6 +491,28 @@ textarea:focus {
     gap: 12px;
 }
 
+.producto-imagen-box {
+    height: 160px;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #e2e8f0;
+}
+
+.producto-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.producto-cuerpo {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+}
+
 .producto h3 {
     font-size: 1.05rem;
     color: #0f172a;
@@ -440,7 +595,11 @@ textarea:focus {
 /* --- Responsive --- */
 @media (max-width: 768px) {
     .inicio-hero {
-        padding: 32px 24px;
+        padding: 32px 24px 12px;
+    }
+
+    .inicio-seccion-titulo > span {
+        display: none;
     }
 
     .inicio-tarjetas {

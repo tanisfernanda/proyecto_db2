@@ -4,113 +4,147 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mi Tienda | Inicio</title>
+  <meta name="description" content="Nexora Tech: tecnología, componentes y asesoría para llevar tus ideas al siguiente nivel." />
+  <title>Nexora Tech | Tecnología para avanzar</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="inicio.css" />
 </head>
 
 <body class="pagina-inicio-body">
-  <header class="navbar">
-    <div class="contenedor nav-contenido">
-      <a href="index.html" class="logo">Mi<strong>Tienda</strong></a>
-      <nav class="nav-links" aria-label="Navegación principal">
-        <a href="index.html" aria-current="page">Inicio</a>
+  <header class="navbar nx-navbar">
+    <div class="contenedor nx-nav">
+      <a href="index.html" class="nx-logo" aria-label="Nexora Tech, inicio">
+        <span class="nx-logo-icon" aria-hidden="true">N</span>
+        <span>NEXORA<span class="nx-logo-accent">TECH</span></span>
+      </a>
+      <nav class="nx-nav-links" aria-label="Navegación principal">
+        <a class="nx-nav-active" href="index.html" aria-current="page">Inicio</a>
         <a href="productos.html">Productos</a>
+        <a href="resenas.html">Reseñas</a>
         <a href="contacto.html">Contacto</a>
       </nav>
+      <a class="nx-nav-cta" href="productos.html">Ver catálogo <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
-  <main class="contenedor pagina-inicio">
-    <section class="inicio-hero" aria-labelledby="tituloInicio">
-      <div class="inicio-copy">
-        <p class="inicio-etiqueta"><span class="estado-punto"></span> Tecnología de nueva generación</p>
-        <h1 id="tituloInicio">El futuro de la tecnología, <span>a tu alcance.</span></h1>
-        <p class="inicio-descripcion">Descubre componentes, periféricos y productos tecnológicos seleccionados para llevar tu setup al siguiente nivel.</p>
-        <div class="inicio-acciones">
-          <a class="btn inicio-boton-principal" href="productos.html">Explorar productos <span aria-hidden="true">&rarr;</span></a>
-          <a class="inicio-boton-secundario" href="contacto.html">Habla con nosotros</a>
+  <main class="nx-main">
+    <section class="nx-hero" aria-labelledby="tituloInicio">
+      <div class="nx-hero-copy">
+        <p class="nx-kicker"><span class="nx-status-dot"></span> TECNOLOGÍA PARA LO QUE VIENE</p>
+        <h1 id="tituloInicio">Ideas grandes.<br /><span>Hardware a la altura.</span></h1>
+        <p class="nx-hero-description">
+          En Nexora Tech reunimos tecnología confiable, componentes y accesorios para que estudies, trabajes y juegues sin límites.
+        </p>
+        <div class="nx-hero-actions">
+          <a class="nx-button nx-button-primary" href="productos.html">Explorar productos <span aria-hidden="true">→</span></a>
+          <a class="nx-button nx-button-quiet" href="contacto.html">Cuéntanos qué necesitas</a>
         </div>
-        <div class="inicio-confianza">
-          <span><strong>01</strong> Tecnología seleccionada</span>
-          <span><strong>02</strong> Atención personalizada</span>
+        <div class="nx-proof">
+          <span><b>01</b> Selección inteligente</span>
+          <span><b>02</b> Atención cercana</span>
         </div>
       </div>
 
-      <div class="inicio-visual" aria-hidden="true">
-        <div class="visual-reticula"></div>
-        <div class="visual-orbita orbita-externa"></div>
-        <div class="visual-orbita orbita-interna"></div>
-        <div class="visual-robot">
-          <svg viewBox="0 0 220 220" role="presentation">
-            <path class="robot-antena" d="M110 33V17m-8 0h16" />
-            <circle class="robot-luz-antena" cx="110" cy="12" r="5" />
-            <path class="robot-cabeza" d="M53 68 68 49h84l15 19v76l-18 20H71l-18-20V68Z" />
-            <path class="robot-visor" d="M69 84h82v39H69z" />
-            <circle class="robot-ojo" cx="91" cy="103" r="7" />
-            <circle class="robot-ojo" cx="129" cy="103" r="7" />
-            <path class="robot-boca" d="M94 137h32" />
-            <path class="robot-lateral" d="M53 91H39v30h14m114-30h14v30h-14" />
-            <path class="robot-cuello" d="M89 164v15m42-15v15m-42 0h42" />
-            <path class="robot-circuito" d="M25 67h20m-20 0v15m170-15h-20m20 0v15M25 151h20m-20 0v-15m170 15h-20m20 0v-15" />
-            <circle class="robot-nodo" cx="25" cy="67" r="3" />
-            <circle class="robot-nodo" cx="195" cy="67" r="3" />
-            <circle class="robot-nodo" cx="25" cy="151" r="3" />
-            <circle class="robot-nodo" cx="195" cy="151" r="3" />
+      <div class="nx-hero-art" aria-hidden="true">
+        <div class="nx-art-grid"></div>
+        <div class="nx-orbit nx-orbit-one"></div>
+        <div class="nx-orbit nx-orbit-two"></div>
+        <div class="nx-chip">
+          <svg viewBox="0 0 240 240" role="presentation">
+            <defs>
+              <linearGradient id="chipGradient" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#b9ff66" />
+                <stop offset="1" stop-color="#48d58d" />
+              </linearGradient>
+            </defs>
+            <path class="nx-chip-pins" d="M78 26v22m28-22v22m28-22v22m28-22v22M78 192v22m28-22v22m28-22v22m28-22v22M26 78h22m-22 28h22m-22 28h22m-22 28h22m118-84h22m-22 28h22m-22 28h22m-22 28h22" />
+            <rect class="nx-chip-frame" x="48" y="48" width="144" height="144" rx="22" />
+            <rect class="nx-chip-core" x="72" y="72" width="96" height="96" rx="14" />
+            <path class="nx-chip-mark" d="M105 102h30m-30 18h30m-30 18h18" />
           </svg>
         </div>
-        <div class="visual-tag tag-superior"><span></span> SISTEMA ACTIVO</div>
-        <div class="visual-tag tag-inferior">TECH<span>_STORE</span> // 2026</div>
+        <div class="nx-art-label nx-art-label-top"><span></span> SISTEMA EN LÍNEA</div>
+        <div class="nx-art-label nx-art-label-bottom">NX / CORE<span>_01</span></div>
+        <div class="nx-art-orbit-dot"></div>
+      </div>
+
+      <div class="nx-hero-index" aria-hidden="true">Nº 01 <span>—</span> NEXT GENERATION</div>
+    </section>
+
+    <section class="nx-stats" aria-label="Lo que nos mueve">
+      <div><span class="nx-stat-value">01</span><span class="nx-stat-label">Tecnología útil</span></div>
+      <div><span class="nx-stat-value">∞</span><span class="nx-stat-label">Ideas por conectar</span></div>
+      <div><span class="nx-stat-value">24/7</span><span class="nx-stat-label">Pasión por innovar</span></div>
+    </section>
+
+    <section class="nx-about" aria-labelledby="tituloEmpresa">
+      <div class="nx-section-heading">
+        <p class="nx-section-label">01 / QUIÉNES SOMOS</p>
+        <h2 id="tituloEmpresa">La tecnología debe abrir caminos, <span>no complicarlos.</span></h2>
+      </div>
+      <div class="nx-about-copy">
+        <p>
+          Nexora Tech es una tienda tecnológica creada para acercar herramientas digitales a las personas. Elegimos productos pensando en el rendimiento, la utilidad y el valor que aportan a cada proyecto.
+        </p>
+        <a class="nx-text-link" href="contacto.html">Conoce nuestro equipo <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
-    <div class="inicio-seccion-titulo">
-      <div>
-        <p>EXPLORA LA TIENDA</p>
-        <h2>Todo para tu mundo digital</h2>
+    <section class="nx-explore" aria-labelledby="tituloExplora">
+      <div class="nx-explore-heading">
+        <div>
+          <p class="nx-section-label">02 / EXPLORA NEXORA</p>
+          <h2 id="tituloExplora">Tu próximo upgrade empieza aquí.</h2>
+        </div>
+        <a class="nx-text-link nx-desktop-link" href="productos.html">Ver todos los productos <span aria-hidden="true">→</span></a>
       </div>
-      <span>TECNOLOGÍA / INNOVACIÓN / RENDIMIENTO</span>
-    </div>
 
-    <section class="inicio-tarjetas" aria-label="Secciones de la tienda">
-      <article class="inicio-tarjeta">
-        <div class="tarjeta-icono" aria-hidden="true">
-          <svg viewBox="0 0 48 48"><path d="M7 17h34v23H7zM4 17l4-9h32l4 9M18 25h12v15H18zM12 13h.01M19 13h.01M26 13h.01M33 13h.01" /></svg>
-        </div>
-        <span class="inicio-numero">01 / CATÁLOGO</span>
-        <h3>Componentes y periféricos</h3>
-        <p>Encuentra productos para armar, mejorar y personalizar tu setup tecnológico.</p>
-        <a href="productos.html#productos">Ver catálogo <span aria-hidden="true">&rarr;</span></a>
-      </article>
+      <div class="nx-cards">
+        <article class="nx-card">
+          <div class="nx-card-top">
+            <span class="nx-card-number">01</span>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 17h32v23H8zM5 17l4-9h30l4 9M18 25h12v15H18zM14 13h.01M21 13h.01M28 13h.01M35 13h.01" /></svg>
+          </div>
+          <p class="nx-card-type">EQUIPA TU SETUP</p>
+          <h3>Componentes y accesorios</h3>
+          <p class="nx-card-copy">Encuentra piezas y periféricos para construir una experiencia a tu medida.</p>
+          <a href="productos.html">Descubrir catálogo <span aria-hidden="true">↗</span></a>
+        </article>
 
-      <article class="inicio-tarjeta">
-        <div class="tarjeta-icono" aria-hidden="true">
-          <svg viewBox="0 0 48 48"><path d="M8 11h32v29H8zM15 5v12m18-12v12M8 21h32M16 28h6m4 0h6m-16 7h6m4 0h6" /></svg>
-        </div>
-        <span class="inicio-numero">02 / INVENTARIO</span>
-        <h3>Stock bajo control</h3>
-        <p>Consulta disponibilidad, precios y detalles de los productos en un solo lugar.</p>
-        <a href="productos.html">Explorar inventario <span aria-hidden="true">&rarr;</span></a>
-      </article>
+        <article class="nx-card nx-card-featured">
+          <div class="nx-card-top">
+            <span class="nx-card-number">02</span>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 10h32v29H8zM15 5v10m18-10v10M8 20h32m-24 7h6m5 0h7m-18 7h6m5 0h7" /></svg>
+          </div>
+          <p class="nx-card-type">ELIGE CON CONFIANZA</p>
+          <h3>Precios y disponibilidad</h3>
+          <p class="nx-card-copy">Revisa el inventario y encuentra opciones claras para tu siguiente proyecto.</p>
+          <a href="productos.html">Ver disponibilidad <span aria-hidden="true">↗</span></a>
+        </article>
 
-      <article class="inicio-tarjeta">
-        <div class="tarjeta-icono" aria-hidden="true">
-          <svg viewBox="0 0 48 48"><path d="M8 25v-4a16 16 0 0 1 32 0v4M8 25h7v12h-4a3 3 0 0 1-3-3zm32 0h-7v12h4a3 3 0 0 0 3-3zM33 38a13 13 0 0 1-10 5h-3" /></svg>
-        </div>
-        <span class="inicio-numero">03 / SOPORTE</span>
-        <h3>Asesoría especializada</h3>
-        <p>¿Buscas algo en particular? Nuestro equipo está listo para ayudarte.</p>
-        <a href="contacto.html">Contactar al equipo <span aria-hidden="true">&rarr;</span></a>
-      </article>
+        <article class="nx-card">
+          <div class="nx-card-top">
+            <span class="nx-card-number">03</span>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 25v-4a16 16 0 0 1 32 0v4M8 25h7v12h-4a3 3 0 0 1-3-3zm32 0h-7v12h4a3 3 0 0 0 3-3zM33 38a13 13 0 0 1-10 5h-3" /></svg>
+          </div>
+          <p class="nx-card-type">HABLEMOS DE TECNOLOGÍA</p>
+          <h3>Asesoría cercana</h3>
+          <p class="nx-card-copy">Cuéntanos qué tienes en mente y te ayudamos a encontrar el camino.</p>
+          <a href="contacto.html">Contactar a Nexora <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="contenedor footer-contenido">
-      <p>&copy; 2026 Mi Tienda — Proyecto Formativo con Node.js, Express y MySQL.</p>
+  <footer class="nx-footer">
+    <div class="contenedor nx-footer-content">
+      <a href="index.html" class="nx-logo nx-footer-logo"><span class="nx-logo-icon" aria-hidden="true">N</span><span>NEXORA<span class="nx-logo-accent">TECH</span></span></a>
+      <p>Tecnología con propósito. Ideas sin límites.</p>
+      <span>&copy; 2026 Nexora Tech</span>
     </div>
   </footer>
 </body>
