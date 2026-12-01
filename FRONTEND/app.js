@@ -61,13 +61,17 @@ function convertirArchivoABase64(archivo) {
 
 // Mostrar vista previa inmediata cuando el usuario escoge una imagen de su pc
 
-if (imagenUrlActualInput) {
+if (imagenArchivoInput && contenedorVistaPrevia && vistaPrevia) {
   imagenArchivoInput.addEventListener("change", async (e) => {
     const archivo = e.target.files[0];
-    if (!archivo) return;
+    if (!archivo) {
+      contenedorVistaPrevia.style.display = "none";
+      return;
+    }
 
     const base64 = await convertirArchivoABase64(archivo);
-    vistaPreviaImagen.src = base64;
+    vistaPrevia.src = base64;
+    textoVistaPrevia.textContent = archivo.name;
     contenedorVistaPrevia.style.display = "flex";
   });
 }
@@ -132,8 +136,8 @@ function cargarEnFormulario(id) {
   imagenUrlActualInput.value = producto.imagen_url || "";
   if (imagenArchivoInput) imagenArchivoInput.value = "";
 
-  if (producto.imagen_url && contenedorVistaPrevia) {
-    vistaPreviaImagen.src = producto.imagen_url;
+  if (producto.imagen_url && contenedorVistaPrevia && vistaPrevia) {
+    vistaPrevia.src = producto.imagen_url;
     textoVistaPrevia.textContent = "Imagen actual en Cloudinary (elige otra si deseas cambiar)";
     contenedorVistaPrevia.style.display = "flex"; // CAMMBIAR
   } else if (contenedorVistaPrevia) {

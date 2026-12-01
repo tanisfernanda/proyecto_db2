@@ -422,6 +422,21 @@ textarea:focus {
     box-shadow: 0 0 0 3px rgba(22, 131, 111, 0.15);
 }
 
+.vista-previa-imagen {
+    align-items: center;
+    gap: 12px;
+    margin-top: 6px;
+    color: #64748b;
+    font-size: 0.82rem;
+}
+
+.vista-previa-imagen img {
+    width: 84px;
+    height: 84px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
 /* Botones */
 .btn {
     padding: 12px;

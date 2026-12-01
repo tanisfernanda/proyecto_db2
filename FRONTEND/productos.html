@@ -53,6 +53,16 @@
             <input type="number" id="stock" placeholder="Ej: 10" required />
           </div>
 
+          <div class="campo">
+            <label for="imagenArchivo">Imagen del producto:</label>
+            <input type="file" id="imagenArchivo" accept="image/*" />
+            <input type="hidden" id="imagenUrlActual" value="" />
+            <div id="contenedorVistaPrevia" class="vista-previa-imagen" style="display: none;">
+              <img id="vistaPrevia" alt="Vista previa de la imagen del producto" />
+              <span id="textoVistaPrevia"></span>
+            </div>
+          </div>
+
           <div class="acciones-form">
             <button type="submit" id="btnGuardar" class="btn btn-guardar">Guardar Producto</button>
             <button type="button" id="btnCancelar" class="btn btn-cancelar" style="display: none;">Cancelar</button>
