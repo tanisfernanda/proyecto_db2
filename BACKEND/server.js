@@ -2,7 +2,8 @@ require("dotenv").config()
 const express = require("express");
 const cors = require("cors");
 const conexion = require("./db"); // Importamos la conexión creada en db.js
-const { subirImagenCloudinary } = require("./cloudinary");
+const Resena=require("./mongo"); // Importamos la conexión creada en resena.js
+const { subirImagenCloudinary } = require("./cloudinary");// servicio de subida de imagenes a cloudinary
 
 const app = express();
 
@@ -182,8 +183,105 @@ app.delete("/contactos/:id", (req, res) => {
     });
 });
 
+//====================================================================================================================
+//rutas de reseña de productos(MONGODB-NoSQL)
+//=====================================================================================================================
+
+//4.OBTENER TODAS LAS RESEÑAS (READ)
+
+app.get("/resenas", async (req, res) => {
+    try {
+        const resenas = await Resena.find().sort({fecha:-1}); // Obtener todas las reseñas de la colección
+        res.json(resenas); // Retornar las reseñas como JSON
+    }   catch (error) {
+        console.error("Error al consultar las reseñas:", error);
+        res.status(500).json({ mensaje: "Error al consultar las reseñas" });
+    }
+});
 
 
+//5.CREAR UNA NUEVA RESEÑA (CREATE)
+app.post("/resenas", async (req, res) => {
+    try {
+      const { producto, cliente, calificacion, comentario, etiquetas, detalles } = req.body;
+      if(!producto || !cliente || !calificacion || !comentario){
+        return res.status(400)
+        .json({ mensaje:"Producto,cliente,calificacion y comentario son obligatorios" });
+      }
+      const nuevaResena = new Resena({
+        producto,
+        cliente,
+        calificacion:Number(calificacion),
+        comentario,
+        etiquetas:{
+            pros:detalles?.pros || "",
+            contras:detalles?.contras || ""
+        }
+      });
+      const resenaGuardada = await nuevaResena.save();
+        res.status(201).json({
+            mensaje: "Reseña registrada correctamente",
+            id: resenaGuardada._id,
+            documento: resenaGuardada
+        });
+    }  
+catch (error) {
+        console.error("Error al crear la reseña:", error);
+        res.status(500).json({ mensaje: "Error al guardar la reseña" });
+    }
+});
+
+//6. actualizar una reseña existente (UPDATE)
+app.put("/resenas/:id", async (req, res) => {
+    try {
+        const id = req.params.id;
+        const { producto, cliente, calificacion, comentario, etiquetas, detalles } = req.body;
+        const resenaActualizada=await Resena.findByIdAndUpdate(
+            id,
+            {
+                producto,
+                cliente,
+                calificacion:Number(calificiacion),
+                cometario,
+                etiquetas:Array.isArray(etiquetas)? etiquetas:[],
+                detalles:{
+                    pros:detalles?.pros || "",
+                    contras:detalles?.contras ||"",
+                }
+            }, 
+            {new:true, runValidators:true}
+        );
+        if(!resenaActualizada){
+            return res.sendStatus(400).json({mensaje:"Reseña no encontrada"})
+        }
+        res.json({
+            mensaje:"Reseña actualizada correctamente",
+            documento:resenaActualizada,
+        });
+    }catch(error){
+        console.error("errror al actualizar reseña:",erorr);
+        res.status(500).json({mensaje:"error al actualizar la reseña"})
+    }
+    });
+
+
+    //7.eliminar una reseña existente(delete)
+    app.delete("/resenas/:id", async (req, res) => {
+        try {
+            const id = req.params.id;
+            const resenaEliminada = await Resena.findByIdAndDelete(id);
+            if(!resenaEliminada){
+                return res.status(404).json({mensaje:"Reseña no encontrada"});
+            }
+            res.json({
+                mensaje:"Reseña eliminada correctamente",
+                documento:resenaEliminada
+            });
+        } catch (error) {
+            console.error("Error al eliminar la reseña:", error);
+            res.status(500).json({ mensaje: "Error al eliminar la reseña" });
+        }
+    });
 
 //====================================================================================================================
 
